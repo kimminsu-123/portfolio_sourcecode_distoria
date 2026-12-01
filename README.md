@@ -21,7 +21,7 @@
 | LivingEntity / HurtBox | `Core/Entity/LivingEntity.cs`, `Core/Entity/HurtBox.cs`, `Utils/Data.cs` |
 | 몬스터 스포너 및 Custom Inspector | `Mob/Stage/MonsterStage.cs`, `MonsterArea.cs`, `MonsterSpawnPoint.cs`, `Mob/Stage/Editor/MonsterStageInspector.cs`, `ScriptableObjects/Pool/ObjectPoolSO.cs` |
 | 석상 시스템 | `Interactables/Statue/StoneStatue.cs` 외, `Utils/Interfaces/IPredicate.cs` |
-| 플레이어 액션 | `Player/Actions/PlayerActionBase.cs`, `PlayerInteractAction.cs`, `PlayerFireAction.cs`, `PlayerReloadAction.cs`, `PlayerEscAction.cs` |
+| 플레이어 액션 | `Player/Actions/PlayerInteractAction.cs`, `PlayerFireAction.cs`, `PlayerReloadAction.cs`, `PlayerEscAction.cs` |
 | 애니메이션 이벤트 툴 | 별도 공개 저장소: [AnimationEventEditorToolkit](https://github.com/kimminsu-123/AnimationEventEditorToolkit) |
 
 경로는 모두 `01_Scripts/` 아래 기준입니다.
