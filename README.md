@@ -15,7 +15,7 @@
 |---|---|
 | 물리 최적화 (Raycast → 총알별 Physics Command → PhysicsManager 일괄 처리) | `Core/Managers/PhysicsManager.cs`, `Core/Sensor/OptimizedSensor.cs`, `OptimizedSensorData.cs`, `OptimizedSensorModel.cs` |
 | 총기 시스템 | `WeaponSystem/Base/WeaponBase.cs`, `WeaponSystem/Normal/WeaponNormal.cs`, `WeaponSystem/WeaponHandler.cs`, `WeaponSystem/Fire/FireStrategy.cs`, `ScriptableObjects/Spread/BaseSpreadDataSO.cs` |
-| 탄창 시스템 | `WeaponSystem/Generator/MagazineGenerator.cs`, `WeaponSystem/Base/MagazineBase.cs` |
+| 탄창 시스템 | `WeaponSystem/Generator/MagazineGenerator.cs`, `WeaponSystem/Base/MagazineBase.cs`, `Core/Managers/WeaponManager.cs` |
 | 총알 시스템 | `WeaponSystem/Base/BulletBase.cs`, `WeaponSystem/Normal/BulletNormal.cs`, `WeaponSystem/Normal/BulletHit/BulletHitHandler.cs`, `Core/Scanner/OverlapBlockScanner.cs` |
 | 데이터 테이블 연동 | `Core/Managers/DatabaseManager.cs`, `ScriptableObjects/DataTables/DataTableSO.cs` |
 | LivingEntity / HurtBox | `Core/Entity/LivingEntity.cs`, `Core/Entity/HurtBox.cs`, `Utils/Data.cs` |

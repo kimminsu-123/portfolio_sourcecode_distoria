@@ -105,9 +105,9 @@ namespace ProjectAAA.Core.OptimizedSensor
         }
     }
     
-    public class OptimizedSphereCastSenser : OptimizedSensor
+    public class OptimizedSphereCastSensor : OptimizedSensor
     {
-        public OptimizedSphereCastSenser(int capacity) : base(capacity)
+        public OptimizedSphereCastSensor(int capacity) : base(capacity)
         {
         }
 
@@ -168,9 +168,9 @@ namespace ProjectAAA.Core.OptimizedSensor
         }
     }
     
-    public class OptimizedOverlapSphereSenser : OptimizedSensor
+    public class OptimizedOverlapSphereSensor : OptimizedSensor
     {
-        public OptimizedOverlapSphereSenser(int capacity) : base(capacity)
+        public OptimizedOverlapSphereSensor(int capacity) : base(capacity)
         {
         }
 
@@ -234,9 +234,9 @@ namespace ProjectAAA.Core.OptimizedSensor
         }
     }
     
-    public class OptimizedOverlapBoxSenser : OptimizedSensor
+    public class OptimizedOverlapBoxSensor : OptimizedSensor
     {
-        public OptimizedOverlapBoxSenser(int capacity) : base(capacity)
+        public OptimizedOverlapBoxSensor(int capacity) : base(capacity)
         {
         }
 
@@ -299,14 +299,14 @@ namespace ProjectAAA.Core.OptimizedSensor
         }
     }
     
-    public class OptimizedOverlapSectorSenser : OptimizedSensor
+    public class OptimizedOverlapSectorSensor : OptimizedSensor
     {
-        private readonly OptimizedOverlapSphereSenser _overlapSphereSenser;
+        private readonly OptimizedOverlapSphereSensor _overlapSphereSensor;
         private readonly OptimizedOverlapSphereSensorData _overlapSphereSensorData;
             
-        public OptimizedOverlapSectorSenser(int capacity) : base(capacity)
+        public OptimizedOverlapSectorSensor(int capacity) : base(capacity)
         {
-            _overlapSphereSenser = new OptimizedOverlapSphereSenser(capacity);
+            _overlapSphereSensor = new OptimizedOverlapSphereSensor(capacity);
             _overlapSphereSensorData = new OptimizedOverlapSphereSensorData(3, 1);
         }
 
@@ -346,8 +346,8 @@ namespace ProjectAAA.Core.OptimizedSensor
             {
                 _overlapSphereSensorData.ResizeResults(maxHits);
             }
-            _overlapSphereSenser.Register(_overlapSphereSensorData);
-            await _overlapSphereSenser.Execute();
+            _overlapSphereSensor.Register(_overlapSphereSensorData);
+            await _overlapSphereSensor.Execute();
             
             int offset = 0;
             foreach (IOptimizedSensorData data in first)

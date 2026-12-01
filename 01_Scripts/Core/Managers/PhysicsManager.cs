@@ -8,10 +8,10 @@ namespace ProjectAAA.Core.Managers
     public class PhysicsManager : SingletonMonoBehavior<PhysicsManager>
     {
         private readonly OptimizedRaycastSensor _raycastSensor = new(200);
-        private readonly OptimizedSphereCastSenser _sphereCastSensor = new(2000);
-        private readonly OptimizedOverlapSphereSenser _overlapSphereSensor = new(200);
-        private readonly OptimizedOverlapBoxSenser _overlapBoxSensor = new(200);
-        private readonly OptimizedOverlapSectorSenser _overlapSectorSensor = new(200);
+        private readonly OptimizedSphereCastSensor _sphereCastSensor = new(2000);
+        private readonly OptimizedOverlapSphereSensor _overlapSphereSensor = new(200);
+        private readonly OptimizedOverlapBoxSensor _overlapBoxSensor = new(200);
+        private readonly OptimizedOverlapSectorSensor _overlapSectorSensor = new(200);
         
         public void AddRaycast(IOptimizedSensorData sensorData)
         {
